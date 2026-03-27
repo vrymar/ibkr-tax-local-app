@@ -1,0 +1,197 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111;
+  background: #f5f5f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  border: 1px solid #777;
+  background: #fff;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+input[type='number'],
+select,
+input[type='file'] {
+  width: 100%;
+  border: 1px solid #bbb;
+  background: #fff;
+  padding: 8px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+}
+
+.app-shell {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.app-header {
+  margin-bottom: 16px;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #d0d0d0;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+}
+
+.wrap {
+  flex-wrap: wrap;
+}
+
+.gap {
+  gap: 12px;
+}
+
+.grid {
+  display: grid;
+  gap: 12px;
+}
+
+.two-columns {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.cards {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.summary-sections {
+  display: grid;
+  gap: 16px;
+}
+
+.summary-block {
+  border: 1px solid #d9d9d9;
+  background: #fcfcfc;
+  padding: 12px;
+}
+
+.summary-block h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.card {
+  border: 1px solid #d0d0d0;
+  padding: 10px;
+  background: #fafafa;
+  cursor: help;
+}
+
+.card-title {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.accent-card {
+  border-color: #8aaad6;
+}
+
+.warning-card {
+  border-color: #d6a27a;
+}
+
+.table-wrap {
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 6px 8px;
+  vertical-align: top;
+  text-align: left;
+  font-size: 13px;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  background: #efefef;
+  z-index: 1;
+}
+
+.muted {
+  color: #666;
+  font-size: 12px;
+}
+
+.hint {
+  margin-top: 8px;
+  color: #444;
+  font-size: 13px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-row input {
+  width: auto;
+}
+
+.error-box {
+  margin-top: 12px;
+  border: 1px solid #d55;
+  background: #fff3f3;
+  color: #8a1f1f;
+  padding: 10px;
+}
+
+.xml-preview {
+  max-height: 260px;
+  overflow: auto;
+  border: 1px solid #ddd;
+  background: #fbfbfb;
+  padding: 12px;
+  font-size: 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.warnings-list {
+  margin: 0;
+  padding-left: 18px;
+}
